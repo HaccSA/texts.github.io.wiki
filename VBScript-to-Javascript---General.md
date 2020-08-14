@@ -5,9 +5,8 @@
 
 -   Variables must be initialized else it is treated as **undefined**
 
-`VbScript
-dim mymessage
+`VbScript`
+`dim mymessage`
 
-JSScript
-var mymessage = "";
-`
+`JSScript`
+`var mymessage = "";`
